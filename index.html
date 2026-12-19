@@ -23,18 +23,18 @@
                     },
                     colors: {
                         navy: {
-                            950: '#090E1A',
-                            900: '#0F172A',
-                            800: '#1E293B',
-                            700: '#334155',
+                            950: '#141416',
+                            900: '#1F2024',
+                            800: '#2E3036',
+                            700: '#454750',
                         },
                         aviation: {
-                            50: '#F0F9FF',
-                            100: '#E0F2FE',
-                            500: '#0EA5E9',
-                            600: '#0284C7',
-                            700: '#0369A1',
-                            800: '#075985',
+                            50: '#FDF2F2',
+                            100: '#FCE7E7',
+                            500: '#991B1B',
+                            600: '#7F1D1D',
+                            700: '#6B1717',
+                            800: '#501010',
                         }
                     }
                 }
@@ -46,8 +46,8 @@
         .tech-grid {
             background-size: 32px 32px;
             background-image: 
-                linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+                linear-gradient(to right, rgba(31, 32, 36, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(31, 32, 36, 0.05) 1px, transparent 1px);
         }
         .tech-grid-dark {
             background-size: 32px 32px;
@@ -95,23 +95,23 @@
     <div class="bg-navy-900 text-slate-300 text-xs border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center space-x-4">
-                <span class="inline-flex items-center font-mono text-[11px] tracking-wider text-sky-400">
+                <span class="inline-flex items-center font-mono text-[11px] tracking-wider text-red-400">
                     <span class="w-2 h-2 rounded-full bg-emerald-400 mr-2 animate-pulse"></span>
                     24/7 AOG DESK ACTIVE
                 </span>
                 <span class="hidden md:inline text-slate-600">|</span>
                 <span class="hidden md:inline-flex items-center text-slate-300">
-                    <i class="fa-solid fa-shield-halved text-sky-400 mr-1.5"></i>
+                    <i class="fa-solid fa-shield-halved text-red-400 mr-1.5"></i>
                     FAA / EASA Multi-Jurisdiction Compliant
                 </span>
             </div>
             <div class="flex items-center space-x-4 font-mono text-[11px]">
                 <a href="tel:+14252686190" class="hover:text-white transition-colors">
-                    <i class="fa-solid fa-phone text-sky-400 mr-1"></i> +1 (425) 268-6190
+                    <i class="fa-solid fa-phone text-red-400 mr-1"></i> +1 (425) 268-6190
                 </a>
                 <span class="text-slate-600">|</span>
                 <a href="mailto:info@AviNovaTech.com" class="hover:text-white transition-colors">
-                    <i class="fa-solid fa-envelope text-sky-400 mr-1"></i> info@AviNovaTech.com
+                    <i class="fa-solid fa-envelope text-red-400 mr-1"></i> info@AviNovaTech.com
                 </a>
             </div>
         </div>
@@ -121,31 +121,15 @@
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <!-- Brand Logo (Custom Inline SVG Technical Turbine/Gear Emblem on Crisp White) -->
+                <!-- Brand Logo -->
                 <button onclick="navigateTo('home')" class="flex items-center space-x-3.5 text-left group focus:outline-none">
-                    <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center group-hover:border-aviation-600 transition-colors shrink-0">
-                        <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AviNova Tech Logo">
-                            <!-- Outer Precision Gear Ring -->
-                            <circle cx="32" cy="32" r="24" stroke="#0F172A" stroke-width="2.5" stroke-dasharray="6 3"/>
-                            <circle cx="32" cy="32" r="19" stroke="#0284C7" stroke-width="1.75"/>
-                            <!-- Turbine Blades -->
-                            <path d="M32 13C34.5 19 34.5 25 32 32C29.5 25 29.5 19 32 13Z" fill="#0F172A"/>
-                            <path d="M32 51C34.5 45 34.5 39 32 32C29.5 39 29.5 45 32 51Z" fill="#0F172A"/>
-                            <path d="M13 32C19 29.5 25 29.5 32 32C25 34.5 19 34.5 13 32Z" fill="#0F172A"/>
-                            <path d="M51 32C45 29.5 39 29.5 32 32C39 34.5 45 34.5 51 32Z" fill="#0F172A"/>
-                            <!-- Diagonal Swept Aerodynamic Blades -->
-                            <path d="M18.5 18.5C24.5 21 28.5 25 32 32C25 28.5 21 24.5 18.5 18.5Z" fill="#0284C7"/>
-                            <path d="M45.5 45.5C39.5 43 35.5 39 32 32C39 35.5 43 39.5 45.5 45.5Z" fill="#0284C7"/>
-                            <path d="M45.5 18.5C43 24.5 39 28.5 32 32C35.5 25 39.5 21 45.5 18.5Z" fill="#0284C7"/>
-                            <path d="M18.5 45.5C21 39.5 25 35.5 32 32C28.5 39 24.5 43 18.5 45.5Z" fill="#0284C7"/>
-                            <!-- Central Spinner Hub -->
-                            <circle cx="32" cy="32" r="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
-                            <circle cx="32" cy="32" r="1.8" fill="#0284C7"/>
-                        </svg>
+                    <div class="w-12 h-12 rounded-xl bg-white border border-slate-200 shadow-xs flex items-center justify-center group-hover:border-aviation-600 transition-colors shrink-0 overflow-hidden p-0.5">
+                        <img src="AviNova-Only.jpg" alt="AviNova Tech Logo" class="w-full h-full object-contain rounded-lg" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <span style="display:none;" class="w-full h-full items-center justify-center font-extrabold text-sm text-navy-900 tracking-tight">AN</span>
                     </div>
                     <div>
                         <div class="text-lg sm:text-xl font-extrabold tracking-tight text-navy-900 leading-none">
-                            AVINOVA <span class="text-aviation-600">TECH</span> LLC
+                            AVI<span class="text-aviation-600">NOVA</span> TECH LLC
                         </div>
                         <div class="text-[10px] sm:text-[11px] font-mono font-semibold tracking-widest text-slate-500 mt-1 uppercase">
                             Aviation Spares <span class="text-aviation-600">|</span> GSE <span class="text-aviation-600">|</span> MRO Services
@@ -194,15 +178,15 @@
                 <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
             </button>
             <button onclick="navigateTo('spares')" data-nav-mobile="spares" class="mobile-nav-link w-full text-left px-4 py-3 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
-                <span>2. Aviation Spares</span>
+                <span>2. Work Stream: Aviation Spares</span>
                 <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
             </button>
             <button onclick="navigateTo('mro')" data-nav-mobile="mro" class="mobile-nav-link w-full text-left px-4 py-3 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
-                <span>3. MRO Services</span>
+                <span>3. Work Stream: MRO Services</span>
                 <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
             </button>
             <button onclick="navigateTo('gse')" data-nav-mobile="gse" class="mobile-nav-link w-full text-left px-4 py-3 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
-                <span>4. GSE &amp; Technical Equipment</span>
+                <span>4. Work Stream: GSE &amp; Technical Equipment</span>
                 <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
             </button>
             <button onclick="navigateTo('partnerships')" data-nav-mobile="partnerships" class="mobile-nav-link w-full text-left px-4 py-3 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
@@ -229,8 +213,8 @@
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
                     <div class="grid lg:grid-cols-12 gap-12 items-center">
                         <div class="lg:col-span-7 space-y-6">
-                            <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-aviation-50 border border-aviation-100 text-aviation-700 text-xs font-mono font-semibold">
-                                <i class="fa-solid fa-satellite-dish"></i>
+                            <div class="inline-flex items-center space-x-2.5 px-3 py-1.5 rounded-full bg-aviation-50 border border-aviation-100 text-aviation-700 text-xs font-mono font-semibold">
+                                <img src="AviNova-Only.jpg" alt="AVINOVA TECH LLC Logo" class="w-4 h-4 rounded-full object-cover" onerror="this.style.display='none';" />
                                 <span>BELLEVUE, WA HQ • GLOBAL AEROSPACE SUPPLY &amp; MRO</span>
                             </div>
                             <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-navy-900 tracking-tight leading-[1.12]">
@@ -239,7 +223,7 @@
                                 <span class="text-aviation-600">Start Predicting.</span>
                             </h1>
                             <p class="text-lg text-slate-600 max-w-2xl leading-relaxed">
-                                <strong>AviNova Tech LLC</strong> engineers mission-critical fleet readiness across fixed-wing aircraft and helicopters. By uniting predictive supply chain intelligence, serialized LRU tracking, and planned MRO execution.
+                                <strong>AviNova Tech LLC</strong> engineers mission-critical fleet readiness across fixed-wing aircraft and helicopters. By uniting predictive supply chain intelligence, serialized LRU tracking, and planned MRO execution, we keep commercial, civil, and defence fleets airborne.
                             </p>
                             <div class="flex flex-wrap gap-3.5 pt-2">
                                 <button onclick="navigateTo('spares')" class="px-6 py-3.5 rounded-xl bg-navy-900 text-white font-semibold text-sm hover:bg-aviation-600 transition-all shadow-sm inline-flex items-center space-x-2">
@@ -258,7 +242,7 @@
                             <div class="bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800 tech-grid-dark relative">
                                 <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
                                     <div>
-                                        <span class="text-[11px] font-mono uppercase tracking-wider text-sky-400">Operational Doctrine</span>
+                                        <span class="text-[11px] font-mono uppercase tracking-wider text-red-400">Operational Doctrine</span>
                                         <h2 class="text-lg font-bold text-white mt-0.5">Fleet Readiness Architecture</h2>
                                     </div>
                                     <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono text-xs font-semibold">
@@ -268,7 +252,7 @@
 
                                 <div class="space-y-4">
                                     <div class="p-4 rounded-xl bg-navy-800/80 border border-slate-700/80 flex items-start space-x-3.5">
-                                        <div class="w-9 h-9 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 shrink-0 mt-0.5">
+                                        <div class="w-9 h-9 rounded-lg bg-red-900/30 border border-red-700/50 flex items-center justify-center text-red-400 shrink-0 mt-0.5">
                                             <i class="fa-solid fa-layer-group"></i>
                                         </div>
                                         <div>
@@ -278,7 +262,7 @@
                                     </div>
 
                                     <div class="p-4 rounded-xl bg-navy-800/80 border border-slate-700/80 flex items-start space-x-3.5">
-                                        <div class="w-9 h-9 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 shrink-0 mt-0.5">
+                                        <div class="w-9 h-9 rounded-lg bg-red-900/30 border border-red-700/50 flex items-center justify-center text-red-400 shrink-0 mt-0.5">
                                             <i class="fa-solid fa-chart-line"></i>
                                         </div>
                                         <div>
@@ -288,7 +272,7 @@
                                     </div>
 
                                     <div class="p-4 rounded-xl bg-navy-800/80 border border-slate-700/80 flex items-start space-x-3.5">
-                                        <div class="w-9 h-9 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 shrink-0 mt-0.5">
+                                        <div class="w-9 h-9 rounded-lg bg-red-900/30 border border-red-700/50 flex items-center justify-center text-red-400 shrink-0 mt-0.5">
                                             <i class="fa-solid fa-file-contract"></i>
                                         </div>
                                         <div>
@@ -300,16 +284,58 @@
 
                                 <div class="mt-6 pt-4 border-t border-slate-800 grid grid-cols-3 gap-2 text-center font-mono">
                                     <div>
-                                        <div class="text-lg font-bold text-sky-400">3</div>
+                                        <div class="text-lg font-bold text-red-400">3</div>
                                         <div class="text-[10px] text-slate-400 uppercase">Core Streams</div>
                                     </div>
-                                    <div class="border-x border-slate-800">
+                                    <span class="px-2.5 py-1 rounded-md bg-red-900/40 border border-red-700/50 text-red-300 font-mono text-xs font-semibold">
+                                        PLANNED MRO
+                                    </span>
+                                </div>
+
+                                <div class="space-y-4">
+                                    <div class="p-4 rounded-xl bg-navy-800/90 border border-navy-700 flex items-start space-x-3.5">
+                                        <div class="w-9 h-9 rounded-lg bg-red-900/30 border border-red-700/40 flex items-center justify-center text-red-400 shrink-0 mt-0.5">
+                                            <i class="fa-solid fa-layer-group"></i>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-white">Work-Order Kitting &amp; Reservation</h3>
+                                            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Parts reserved prior to job induction—eliminating technician walk-down delays during scheduled checks.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="p-4 rounded-xl bg-navy-800/90 border border-navy-700 flex items-start space-x-3.5">
+                                        <div class="w-9 h-9 rounded-lg bg-red-900/30 border border-red-700/40 flex items-center justify-center text-red-400 shrink-0 mt-0.5">
+                                            <i class="fa-solid fa-chart-line"></i>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-white">Predictive TAT &amp; Shortage Analytics</h3>
+                                            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Historical repair turnaround trends trigger expedited component replenishment before AOG events occur.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="p-4 rounded-xl bg-navy-800/90 border border-navy-700 flex items-start space-x-3.5">
+                                        <div class="w-9 h-9 rounded-lg bg-red-900/30 border border-red-700/40 flex items-center justify-center text-red-400 shrink-0 mt-0.5">
+                                            <i class="fa-solid fa-file-contract"></i>
+                                        </div>
+                                        <div>
+                                            <h3 class="text-sm font-bold text-white">FAA / EASA Airworthiness Reconciliation</h3>
+                                            <p class="text-xs text-gray-300 mt-1 leading-relaxed">Full dual-release traceability and serialized flight-hour/cycle records across global jurisdictions.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-6 pt-4 border-t border-navy-700 grid grid-cols-3 gap-2 text-center font-mono">
+                                    <div>
+                                        <div class="text-lg font-bold text-red-400">3</div>
+                                        <div class="text-[10px] text-gray-400 uppercase">Core Streams</div>
+                                    </div>
+                                    <div class="border-x border-navy-700">
                                         <div class="text-lg font-bold text-white">24/7</div>
-                                        <div class="text-[10px] text-slate-400 uppercase">AOG Fast Lane</div>
+                                        <div class="text-[10px] text-gray-400 uppercase">AOG Fast Lane</div>
                                     </div>
                                     <div>
-                                        <div class="text-lg font-bold text-emerald-400">100%</div>
-                                        <div class="text-[10px] text-slate-400 uppercase">Traceability</div>
+                                        <div class="text-lg font-bold text-red-300">100%</div>
+                                        <div class="text-[10px] text-gray-400 uppercase">Traceability</div>
                                     </div>
                                 </div>
                             </div>
@@ -420,20 +446,20 @@
                         </div>
 
                         <!-- Card 4: Benchmark Partnership -->
-                        <div onclick="navigateTo('partnerships')" class="cursor-pointer group bg-navy-900 text-white rounded-2xl p-6 border border-navy-800 hover:border-sky-400 shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
+                        <div onclick="navigateTo('partnerships')" class="cursor-pointer group bg-navy-900 text-white rounded-2xl p-6 border border-navy-800 hover:border-red-400 shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
                             <div>
                                 <div class="flex items-center justify-between mb-5">
-                                    <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/30 text-sky-400 flex items-center justify-center text-xl group-hover:bg-sky-500 group-hover:text-white transition-colors">
+                                    <div class="w-12 h-12 rounded-xl bg-red-900/30 border border-red-700/50 text-red-400 flex items-center justify-center text-xl group-hover:bg-aviation-600 group-hover:text-white transition-colors">
                                         <i class="fa-solid fa-globe"></i>
                                     </div>
-                                    <span class="font-mono text-xs font-semibold text-sky-400">ALLIANCE</span>
+                                    <span class="font-mono text-xs font-semibold text-red-400">ALLIANCE</span>
                                 </div>
-                                <h3 class="text-lg font-bold text-white group-hover:text-sky-400 transition-colors">Benchmark Partnership</h3>
+                                <h3 class="text-lg font-bold text-white group-hover:text-red-400 transition-colors">Benchmark Partnership</h3>
                                 <p class="text-sm text-slate-300 mt-2 leading-relaxed">
                                     Exclusive agency partnership with Benchmark Supply &amp; Services (SMC-Pvt) Ltd. serving Pakistan.
                                 </p>
                             </div>
-                            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-bold text-sky-400">
+                            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-bold text-red-400">
                                 <span>View Agency Scope</span>
                                 <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
                             </div>
@@ -502,7 +528,7 @@
             <!-- Page Header Banner -->
             <div class="bg-navy-900 text-white tech-grid-dark border-b border-slate-800">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-sky-400 mb-3">
+                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-red-400 mb-3">
                         <button onclick="navigateTo('home')" class="hover:underline">HOME</button>
                         <span>/</span>
                         <span>WORK STREAM 01</span>
@@ -614,7 +640,7 @@
                             </div>
                             <h3 class="text-2xl font-extrabold text-navy-900">Multi-Jurisdiction Airworthiness Tracking (FAA / EASA)</h3>
                             <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-                                Components removed from an FAA-registered aircraft cannot transition to EASA or national fleets without rigorous paperwork reconciliation. AviNova manages back-to-birth trace, FAA Form 8130-3, EASA Form 1, and dual-release certifications so cross-border fleet transitions occur seamlessly and compliantly.
+                                Components removed from an FAA-registered aircraft cannot transition to EASA or national civil/defence fleets without rigorous paperwork reconciliation. AviNova manages back-to-birth trace, FAA Form 8130-3, EASA Form 1, and dual-release certifications so cross-border fleet transitions occur seamlessly and compliantly.
                             </p>
                         </div>
                         <div class="lg:col-span-4 grid grid-cols-2 gap-3 font-mono text-center">
@@ -639,7 +665,7 @@
             <!-- Page Header Banner -->
             <div class="bg-navy-900 text-white tech-grid-dark border-b border-slate-800">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-sky-400 mb-3">
+                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-red-400 mb-3">
                         <button onclick="navigateTo('home')" class="hover:underline">HOME</button>
                         <span>/</span>
                         <span>WORK STREAM 02</span>
@@ -732,7 +758,7 @@
                 <!-- Repeat Defect Elimination Loop (Identify -> Analyze -> Prevent -> Improve) -->
                 <div class="mt-12 bg-navy-900 text-white rounded-2xl p-8 sm:p-10 tech-grid-dark border border-slate-800">
                     <div class="max-w-3xl mb-8">
-                        <span class="text-xs font-mono uppercase tracking-wider text-sky-400">Continuous Reliability Loop</span>
+                        <span class="text-xs font-mono uppercase tracking-wider text-red-400">Continuous Reliability Loop</span>
                         <h3 class="text-2xl font-extrabold mt-1">Repeat-Defect Elimination Framework</h3>
                         <p class="text-slate-300 text-sm mt-2">
                             We track recurring system snags across your fleet to eliminate chronic component removals and boost dispatch reliability.
@@ -740,7 +766,7 @@
                     </div>
                     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
                         <div class="p-5 rounded-xl bg-navy-800 border border-slate-700">
-                            <div class="flex items-center justify-between text-sky-400 font-mono text-xs font-bold mb-2">
+                            <div class="flex items-center justify-between text-red-400 font-mono text-xs font-bold mb-2">
                                 <span>STEP 01</span>
                                 <i class="fa-solid fa-magnifying-glass"></i>
                             </div>
@@ -748,7 +774,7 @@
                             <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Track repeat defects across the fleet by ATA chapter, tail number, and serial number.</p>
                         </div>
                         <div class="p-5 rounded-xl bg-navy-800 border border-slate-700">
-                            <div class="flex items-center justify-between text-sky-400 font-mono text-xs font-bold mb-2">
+                            <div class="flex items-center justify-between text-red-400 font-mono text-xs font-bold mb-2">
                                 <span>STEP 02</span>
                                 <i class="fa-solid fa-chart-pie"></i>
                             </div>
@@ -756,7 +782,7 @@
                             <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Isolate root causes, environmental triggers, and shop overhaul trends.</p>
                         </div>
                         <div class="p-5 rounded-xl bg-navy-800 border border-slate-700">
-                            <div class="flex items-center justify-between text-sky-400 font-mono text-xs font-bold mb-2">
+                            <div class="flex items-center justify-between text-red-400 font-mono text-xs font-bold mb-2">
                                 <span>STEP 03</span>
                                 <i class="fa-solid fa-shield-halved"></i>
                             </div>
@@ -783,7 +809,7 @@
             <!-- Page Header Banner -->
             <div class="bg-navy-900 text-white tech-grid-dark border-b border-slate-800">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-sky-400 mb-3">
+                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-red-400 mb-3">
                         <button onclick="navigateTo('home')" class="hover:underline">HOME</button>
                         <span>/</span>
                         <span>WORK STREAM 03</span>
@@ -817,7 +843,7 @@
                             <span class="text-xs font-mono font-bold text-aviation-600 uppercase">Flight-Line Operations</span>
                             <h2 class="text-xl font-extrabold text-navy-900 mt-1">Aviation Ground Support Equipment (GSE)</h2>
                             <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-                                Full-spectrum ground support hardware engineered for all.
+                                Full-spectrum ground support hardware engineered for commercial airports, civil heliports, and defence airbases across all aircraft types.
                             </p>
                             <ul class="mt-4 space-y-2 text-xs text-slate-700 font-medium border-t border-slate-100 pt-4">
                                 <li class="flex items-center space-x-2"><i class="fa-solid fa-check text-aviation-600"></i><span>Ground Power Units (GPUs), Air Start Units &amp; Hydraulic Mules</span></li>
@@ -836,7 +862,7 @@
                             <span class="text-xs font-mono font-bold text-aviation-600 uppercase">Precision Metrology</span>
                             <h2 class="text-xl font-extrabold text-navy-900 mt-1">Tools, Measuring &amp; Diagnostic Equipment</h2>
                             <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-                                Certified aircraft maintenance tooling, avionics test benches, and calibrated diagnostic equipment meeting stringent OEM specifications.
+                                Certified aircraft maintenance tooling, avionics test benches, and calibrated diagnostic equipment meeting stringent OEM and defence specifications.
                             </p>
                             <ul class="mt-4 space-y-2 text-xs text-slate-700 font-medium border-t border-slate-100 pt-4">
                                 <li class="flex items-center space-x-2"><i class="fa-solid fa-check text-aviation-600"></i><span>Pitot-static testers, avionics bus analyzers &amp; ultrasonic NDT</span></li>
@@ -855,12 +881,12 @@
                             <span class="text-xs font-mono font-bold text-aviation-600 uppercase">Tactical &amp; Perimeter Systems</span>
                             <h2 class="text-xl font-extrabold text-navy-900 mt-1">Drone &amp; Security Equipment</h2>
                             <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-                                Specialized unmanned aerial systems (UAS), counter-drone sensors, and airfield security infrastructure.
+                                Specialized unmanned aerial systems (UAS), counter-drone sensors, and airfield security infrastructure for civil and defence installations.
                             </p>
                             <ul class="mt-4 space-y-2 text-xs text-slate-700 font-medium border-t border-slate-100 pt-4">
                                 <li class="flex items-center space-x-2"><i class="fa-solid fa-check text-aviation-600"></i><span>Inspection &amp; surveillance UAS platforms and payloads</span></li>
                                 <li class="flex items-center space-x-2"><i class="fa-solid fa-check text-aviation-600"></i><span>Airfield perimeter screening, detection &amp; security hardware</span></li>
-                                <li class="flex items-center space-x-2"><i class="fa-solid fa-check text-aviation-600"></i><span>Export-compliant provisioning for authorized entities</span></li>
+                                <li class="flex items-center space-x-2"><i class="fa-solid fa-check text-aviation-600"></i><span>Export-compliant provisioning for authorized government &amp; defence entities</span></li>
                             </ul>
                         </div>
                     </div>
@@ -909,18 +935,18 @@
             <!-- Page Header Banner -->
             <div class="bg-navy-900 text-white tech-grid-dark border-b border-slate-800">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-sky-400 mb-3">
+                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-red-400 mb-3">
                         <button onclick="navigateTo('home')" class="hover:underline">HOME</button>
                         <span>/</span>
                         <span>STRATEGIC ALLIANCE</span>
                     </div>
                     <div class="max-w-4xl">
-                        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-300 font-mono text-xs mb-4">
+                        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-red-900/30 border border-red-700/50 text-red-300 font-mono text-xs mb-4">
                             <i class="fa-solid fa-certificate"></i>
                             <span>EXCLUSIVE AGENCY AGREEMENT</span>
                         </div>
                         <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
-                            AviNova Tech LLC <span class="text-sky-400">&amp;</span> Benchmark Supply &amp; Services
+                            Avi<span class="text-red-400">Nova</span> Tech LLC <span class="text-red-400">&amp;</span> Benchmark Supply &amp; Services
                         </h1>
                         <p class="text-slate-300 mt-3 text-base sm:text-lg leading-relaxed">
                             Bridging US aerospace sourcing and predictive MRO engineering with dedicated on-the-ground aviation execution across Pakistan.
@@ -938,10 +964,10 @@
                             <span class="text-xs font-mono font-bold text-aviation-600 uppercase">Official Mandate &amp; Registration</span>
                             <h2 class="text-2xl font-extrabold text-navy-900">Exclusive &amp; Authorized Agency Appointment for Pakistan</h2>
                             <p class="text-slate-600 text-sm leading-relaxed">
-                                Under formal Agency Agreement (<strong>Ref: BM-MOU-AVI/001</strong>), <strong>AviNova Tech LLC (Bellevue, WA, USA)</strong> has appointed <strong>Benchmark Supply &amp; Services (SMC-Pvt) Limited (Rawalpindi, Pakistan)</strong> as its exclusive and authorized agent in Pakistan.
+                                Under formal Agency Agreement (<strong>Ref: BM-MOU-AVI/001</strong>) and registration with the <strong>Ministry of Defence Production — Directorate General Defence Purchase (DGDP), Government of Pakistan</strong>, <strong>AviNova Tech LLC (Bellevue, WA, USA)</strong> has appointed <strong>Benchmark Supply &amp; Services (SMC-Pvt) Limited (Rawalpindi, Pakistan)</strong> as its exclusive and authorized agent in Pakistan through <strong>December 15, 2029</strong>.
                             </p>
                             <p class="text-slate-600 text-sm leading-relaxed">
-                                Guided by Benchmark's core service philosophy—<em>"Earn to Serve"</em>—the alliance delivers transparent, regulation-compliant procurement, local warehousing, technical support, and warranty-backed aviation solutions for Pakistan's Civil aviation sectors</strong>.
+                                Guided by Benchmark's core service philosophy—<em>"Earn to Serve"</em>—the alliance delivers transparent, regulation-compliant procurement, local warehousing, technical support, and warranty-backed aviation solutions for Pakistan's <strong>Government, Semi-Government, Defence, and Civil aviation sectors</strong>.
                             </p>
                         </div>
                         <div class="lg:col-span-4 bg-slate-50 rounded-xl p-5 border border-slate-200 font-mono text-xs space-y-3">
@@ -954,12 +980,12 @@
                                 <span class="font-bold text-aviation-700">Pakistan (Exclusive Authorized Agent)</span>
                             </div>
                             <div class="border-b border-slate-200 pb-2.5">
-                                <span class="text-slate-400 block">Coverage Area</span>
-                                <span class="font-bold text-navy-900">Pakistan</span>
+                                <span class="text-slate-400 block">VALIDITY TERM</span>
+                                <span class="font-bold text-navy-900">5-Year Mandate (Until 15 Dec 2029)</span>
                             </div>
                             <div>
                                 <span class="text-slate-400 block">SECTORS SERVED</span>
-                                <span class="font-bold text-navy-900">Aviation • Civil</span>
+                                <span class="font-bold text-navy-900">Defence • Gov • Semi-Gov • Civil</span>
                             </div>
                         </div>
                     </div>
@@ -1046,15 +1072,14 @@
                         <!-- Office 1: AviNova USA -->
                         <div class="bg-navy-900 text-white rounded-2xl p-7 border border-slate-800">
                             <div class="flex items-center justify-between mb-4">
-                                <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 font-mono text-xs font-semibold">GLOBAL HEADQUARTERS • USA</span>
+                                <span class="px-3 py-1 rounded-full bg-red-900/30 border border-red-700/50 text-red-400 font-mono text-xs font-semibold">GLOBAL HEADQUARTERS • USA</span>
                                 <i class="fa-solid fa-building text-slate-400"></i>
                             </div>
-                            <h4 class="text-xl font-bold">AVINOVA TECH LLC</h4>
-                            <p class="text-sm text-sky-400 font-semibold mt-1">Director</p>
+                            <h4 class="text-xl font-bold">AVI<span class="text-red-400">NOVA</span> TECH LLC</h4>
+                            <p class="text-sm text-red-400 font-semibold mt-1">Director</p>
                             <div class="mt-4 pt-4 border-t border-slate-800 space-y-2 text-sm text-slate-300">
-                                <p><i class="fa-solid fa-location-dot text-sky-400 w-5"></i> 406 166th Ave NE, Bellevue, WA 98008, USA</p>
-                                <p><i class="fa-solid fa-phone text-sky-400 w-5"></i> +1 (425) 268-6190</p>
-                                <p><i class="fa-solid fa-envelope text-sky-400 w-5"></i> info@AviNovaTech.com</p>
+                                <p><i class="fa-solid fa-phone text-red-400 w-5"></i> +1 (425) 268-6190</p>
+                                <p><i class="fa-solid fa-envelope text-red-400 w-5"></i> info@AviNovaTech.com</p>
                             </div>
                         </div>
 
@@ -1065,7 +1090,9 @@
                                 <i class="fa-solid fa-landmark text-slate-400"></i>
                             </div>
                             <h4 class="text-xl font-bold text-navy-900">BENCHMARK SUPPLY &amp; SERVICES (SMC-PVT) LTD.</h4>
+                            <p class="text-sm text-aviation-600 font-semibold mt-1">Kamran Hameed — Director</p>
                             <div class="mt-4 pt-4 border-t border-slate-100 space-y-2 text-sm text-slate-600">
+                                <p><i class="fa-solid fa-location-dot text-aviation-600 w-5"></i> 537/D-2, Lane No. 2, Westridge-3, Rawalpindi, Pakistan</p>
                                 <p><i class="fa-solid fa-shield-halved text-aviation-600 w-5"></i> Authorized Representative for Civil, Gov &amp; Defence Sectors</p>
                                 <p><i class="fa-solid fa-handshake text-aviation-600 w-5"></i> Philosophy: <em>"Earn to Serve"</em> — Quality, Reliability &amp; Integrity</p>
                             </div>
@@ -1082,12 +1109,12 @@
             <!-- Page Header Banner -->
             <div class="bg-navy-900 text-white tech-grid-dark border-b border-slate-800">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-sky-400 mb-3">
+                    <div class="flex flex-wrap items-center gap-2 text-xs font-mono text-red-400 mb-3">
                         <button onclick="navigateTo('home')" class="hover:underline">HOME</button>
                         <span>/</span>
                         <span>CONTACT &amp; RFQ</span>
                     </div>
-                    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Contact AviNova Tech &amp; Submit an RFQ</h1>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Contact Avi<span class="text-red-400">Nova</span> Tech &amp; Submit an RFQ</h1>
                     <p class="text-slate-300 mt-3 text-base sm:text-lg max-w-2xl leading-relaxed">
                         Connect directly with our USA engineering and supply chain team—or route Pakistan inquiries through our authorized partner, Benchmark Supply &amp; Services.
                     </p>
@@ -1110,7 +1137,7 @@
                                     </div>
                                     <div>
                                         <label for="organization" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Organization / Operator *</label>
-                                        <input type="text" id="organization" required placeholder="Airline, MRO, or Other Agency" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aviation-600 focus:ring-2 focus:ring-aviation-600/20">
+                                        <input type="text" id="organization" required placeholder="Airline, MRO, or Defence Agency" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-aviation-600 focus:ring-2 focus:ring-aviation-600/20">
                                     </div>
                                 </div>
 
@@ -1132,7 +1159,7 @@
                                             <option value="Aviation Spares / AOG">Aviation Spares / AOG Fast Lane</option>
                                             <option value="Planned MRO Services">Planned MRO &amp; Overhaul Services</option>
                                             <option value="GSE & Diagnostic Equipment">GSE, Tooling &amp; Diagnostic Equipment</option>
-                                            <option value="Pakistan (Benchmark)">Pakistan Inquiry (via Benchmark)</option>
+                                            <option value="Pakistan Defence/Civil (Benchmark)">Pakistan Defence / Civil Inquiry (via Benchmark)</option>
                                             <option value="General Partnership">Strategic / OEM Partnership</option>
                                         </select>
                                     </div>
@@ -1177,27 +1204,23 @@
                     <div class="lg:col-span-5 space-y-6">
                         <!-- Card 1: US Global HQ -->
                         <div class="bg-navy-900 text-white rounded-2xl p-7 border border-slate-800 shadow-sm">
-                            <span class="px-2.5 py-1 rounded bg-sky-500/10 border border-sky-500/30 text-sky-400 font-mono text-[11px] font-semibold">
+                            <span class="px-2.5 py-1 rounded bg-red-900/30 border border-red-700/50 text-red-400 font-mono text-[11px] font-semibold">
                                 GLOBAL HEADQUARTERS (USA)
                             </span>
-                            <h3 class="text-xl font-extrabold mt-3">AVINOVA TECH LLC</h3>
+                            <h3 class="text-xl font-extrabold mt-3">AVI<span class="text-red-400">NOVA</span> TECH LLC</h3>
                             <div class="mt-5 space-y-3.5 text-sm text-slate-300">
-                                <div class="flex items-start space-x-3">
-                                    <i class="fa-solid fa-location-dot text-sky-400 mt-1"></i>
-                                    <span>406 166th Ave NE<br>Bellevue, WA 98008, USA</span>
-                                </div>
                                 <div class="flex items-center space-x-3">
-                                    <i class="fa-solid fa-phone text-sky-400"></i>
+                                    <i class="fa-solid fa-phone text-red-400"></i>
                                     <a href="tel:+14252686190" class="hover:text-white transition-colors font-mono">+1 (425) 268-6190</a>
                                 </div>
                                 <div class="flex items-center space-x-3">
-                                    <i class="fa-solid fa-envelope text-sky-400"></i>
+                                    <i class="fa-solid fa-envelope text-red-400"></i>
                                     <a href="mailto:info@AviNovaTech.com" class="hover:text-white transition-colors font-mono">info@AviNovaTech.com</a>
                                 </div>
                             </div>
 
                             <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
-                                <button onclick="copyContactInfo('AviNova Tech LLC | 406 166th Ave NE, Bellevue, WA 98008, USA | +1 (425) 268-6190 | info@AviNovaTech.com', this)" class="text-xs font-mono text-sky-400 hover:text-sky-300 inline-flex items-center space-x-1.5">
+                                <button onclick="copyContactInfo('AviNova Tech LLC | Bellevue, WA, USA | +1 (425) 268-6190 | info@AviNovaTech.com', this)" class="text-xs font-mono text-red-400 hover:text-red-300 inline-flex items-center space-x-1.5">
                                     <i class="fa-regular fa-copy"></i>
                                     <span>Copy US HQ Details</span>
                                 </button>
@@ -1210,18 +1233,21 @@
                                 EXCLUSIVE AGENT IN PAKISTAN
                             </span>
                             <h3 class="text-lg font-extrabold text-navy-900 mt-3">BENCHMARK SUPPLY &amp; SERVICES (SMC-PVT) LTD.</h3>
-                             <div class="mt-5 space-y-3 text-sm text-slate-600">
+                            <p class="text-xs font-mono text-slate-500 mt-0.5">Director: Kamran Hameed</p>
+
+                            <div class="mt-5 space-y-3 text-sm text-slate-600">
                                 <div class="flex items-start space-x-3">
                                     <i class="fa-solid fa-location-dot text-aviation-600 mt-1"></i>
+                                    <span>537/D-2, Lane No. 2, Westridge-3<br>Rawalpindi, Pakistan</span>
                                 </div>
                                 <div class="flex items-start space-x-3">
                                     <i class="fa-solid fa-file-shield text-aviation-600 mt-1"></i>
-                                    <span>Authorized Agent for Pakistan</span>
+                                    <span>Authorized Agent for Government, Semi-Government, Civil &amp; Defence Organizations (MoDP / DGDP Registered)</span>
                                 </div>
                             </div>
 
                             <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
-                                <button onclick="copyContactInfo('Benchmark Supply & Services (SMC-Pvt) Ltd. Pakistan', this)" class="text-xs font-mono text-aviation-600 hover:text-aviation-800 inline-flex items-center space-x-1.5">
+                                <button onclick="copyContactInfo('Benchmark Supply & Services (SMC-Pvt) Ltd. | 537/D-2, Lane No. 2, Westridge-3, Rawalpindi, Pakistan', this)" class="text-xs font-mono text-aviation-600 hover:text-aviation-800 inline-flex items-center space-x-1.5">
                                     <i class="fa-regular fa-copy"></i>
                                     <span>Copy Pakistan Office Details</span>
                                 </button>
@@ -1241,17 +1267,13 @@
                 <!-- Brand Summary -->
                 <div class="lg:col-span-5 space-y-4">
                     <div class="flex items-center space-x-3">
-                        <div class="w-9 h-9 rounded-lg bg-white flex items-center justify-center">
-                            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <circle cx="32" cy="32" r="22" stroke="#0F172A" stroke-width="3"/>
-                                <path d="M32 14L35 32L32 50L29 32L32 14Z" fill="#0F172A"/>
-                                <path d="M14 32L32 29L50 32L32 35L14 32Z" fill="#0284C7"/>
-                                <circle cx="32" cy="32" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-                            </svg>
+                        <div class="w-9 h-9 rounded-lg bg-white flex items-center justify-center overflow-hidden p-0.5">
+                            <img src="AviNova-Only.jpg" alt="AviNova Tech Logo" class="w-full h-full object-contain rounded-lg" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <span style="display:none;" class="w-full h-full items-center justify-center font-extrabold text-xs text-navy-900">AN</span>
                         </div>
                         <div>
-                            <div class="text-white font-extrabold tracking-tight text-base">AVINOVA TECH LLC</div>
-                            <div class="text-[10px] font-mono text-sky-400 tracking-wider">AVIATION SPARES | GSE | MRO SERVICES</div>
+                            <div class="text-white font-extrabold tracking-tight text-base">AVI<span class="text-red-400">NOVA</span> TECH LLC</div>
+                            <div class="text-[10px] font-mono text-red-400 tracking-wider">AVIATION SPARES | GSE | MRO SERVICES</div>
                         </div>
                     </div>
                     <p class="text-xs leading-relaxed text-slate-400 max-w-sm">
@@ -1263,10 +1285,10 @@
                 <div class="lg:col-span-3 space-y-3">
                     <h4 class="text-xs font-mono font-bold uppercase tracking-wider text-white">Work Streams</h4>
                     <ul class="space-y-2 text-xs">
-                        <li><button onclick="navigateTo('spares')" class="hover:text-sky-400 transition-colors">Aviation Spares &amp; AOG</button></li>
-                        <li><button onclick="navigateTo('mro')" class="hover:text-sky-400 transition-colors">Planned MRO Services</button></li>
-                        <li><button onclick="navigateTo('gse')" class="hover:text-sky-400 transition-colors">GSE &amp; Diagnostic Equipment</button></li>
-                        <li><button onclick="navigateTo('partnerships')" class="hover:text-sky-400 transition-colors">Benchmark Partnership</button></li>
+                        <li><button onclick="navigateTo('spares')" class="hover:text-red-400 transition-colors">Aviation Spares &amp; AOG</button></li>
+                        <li><button onclick="navigateTo('mro')" class="hover:text-red-400 transition-colors">Planned MRO Services</button></li>
+                        <li><button onclick="navigateTo('gse')" class="hover:text-red-400 transition-colors">GSE &amp; Diagnostic Equipment</button></li>
+                        <li><button onclick="navigateTo('partnerships')" class="hover:text-red-400 transition-colors">Benchmark Partnership</button></li>
                     </ul>
                 </div>
 
@@ -1277,7 +1299,7 @@
                         <li>Phone: <a href="tel:+14252686190" class="text-slate-300 hover:text-white">+1 (425) 268-6190</a></li>
                         <li>Email: <a href="mailto:info@AviNovaTech.com" class="text-slate-300 hover:text-white">info@AviNovaTech.com</a></li>
                         <li class="pt-1">
-                            <button onclick="navigateTo('contact')" class="text-sky-400 font-semibold hover:underline">
+                            <button onclick="navigateTo('contact')" class="text-red-400 font-semibold hover:underline">
                                 Open RFQ &amp; Contact Portal &rarr;
                             </button>
                         </li>
